@@ -1,0 +1,50 @@
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 24px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.step-item { display: flex; align-items: center; gap: 8px; }
+
+.step-number {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 0.875rem;
+  border: 3px solid #000;
+  box-shadow: 3px 3px 0px #000;
+  background: var(--color-bg);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.step-number.active { background: var(--color-accent); }
+.step-number.completed { background: var(--color-success); color: #fff; }
+
+.step-label {
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.step-connector {
+  width: 32px;
+  height: 3px;
+  background: #000;
+  margin: 0 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 400px) {
+  .step-label { display: none; }
+  .step-connector { width: 16px; margin: 0 4px; }
+}
